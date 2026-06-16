@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const CONTACT_EMAIL = 'mmnobd36@gmail.com';
+  const CONTACT_EMAIL = 'umekana.0917@gmail.com';
 
   function openMail(subject, body) {
     const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
