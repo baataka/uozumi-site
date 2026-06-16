@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>魚住かな 公式サイト｜名古屋市瑞穂区 政治活動サイト</title>
+  <meta name="description" content="魚住かな（うおずみかな）公式サイト。愛知県名古屋市在住、二児の母。食の安全、オーガニック給食、コンポスト普及、子育て支援に取り組んでいます。">
+  <meta name="keywords" content="魚住かな,うおずみかな,名古屋市瑞穂区,名古屋市,食の安全,オーガニック給食,コンポスト,子育て支援">
+
+  <!-- OGP -->
+  <meta property="og:title" content="魚住かな 公式サイト｜名古屋市瑞穂区 政治活動サイト">
+  <meta property="og:description" content="食べることは生きること。食の安全と子育て支援に取り組む魚住かなの政策・プロフィールはこちら。">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+  <!-- ==========================================
+       NAVIGATION
+  =========================================== -->
+  <nav class="nav" id="main-nav">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-name">魚住かな</span>
+        <!--
+          🗳️ 告示前後の文言切り替え方法:
+          告示前（現在）：名古屋市瑞穂区 政治活動サイト
+          告示後（選挙期間中）：選挙種別に合わせた表示へ変更
+        -->
+        <span class="nav__logo-sub">名古屋市瑞穂区 政治活動サイト</span>
+      </a>
+      <button class="nav__hamburger" id="nav-hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#profile" class="nav__link">プロフィール</a></li>
+        <li><a href="#why" class="nav__link">想い</a></li>
+        <li><a href="#policies" class="nav__link">政策</a></li>
+        <li><a href="#activities" class="nav__link">活動報告</a></li>
+        <li><a href="#support" class="nav__link nav__link--cta">サポーター登録</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       HERO SECTION
+  =========================================== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-orbs">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
+    </div>
+
+    <div class="hero__container">
+      <!-- Left: Text Content -->
+      <div class="hero__content" data-animate="fade-up">
+        <p class="hero__label">
+          <span class="hero__label-line"></span>
+          <!-- 🗳️ 告示後は選挙種別に合わせた表示へ変更 -->
+          名古屋市瑞穂区で活動中
+        </p>
+        <h1 class="hero__name">
+          魚住<span class="hero__name-space"> </span><span class="hero__name-highlight">かな</span>
+        </h1>
+        <p class="hero__name-en">UOZUMI KANA</p>
+        <p class="hero__catch">
+          食べることは、生きること。<br>
+          <span class="hero__catch-accent">子どもたちの未来を守る。</span>
+        </p>
+        <div class="hero__buttons">
+          <a href="#policies" class="btn btn--primary" id="hero-policies-btn">
+            <i class="fa-solid fa-file-lines"></i>
+            政策を見る
+          </a>
+          <a href="#support" class="btn btn--outline-dark" id="hero-support-btn">
+            <i class="fa-solid fa-heart"></i>
+            活動を応援する
+          </a>
+        </div>
+        <div class="hero__tags">
+          <span class="hero__tag">🌾 食の安全</span>
+          <span class="hero__tag">👶 子育て支援</span>
+          <span class="hero__tag">🌱 コンポスト普及</span>
+        </div>
+      </div>
+
+      <!-- Right: Photo -->
+      <div class="hero__image-wrap" data-animate="fade-left">
+        <div class="hero__image-ring hero__image-ring--outer"></div>
+        <div class="hero__image-ring hero__image-ring--inner"></div>
+        <div class="hero__image-blob"></div>
+        <img
+          src="images/hero.jpg"
+          alt="魚住かな プロフィール写真"
+          class="hero__image"
+          id="hero-image"
+          onerror="this.parentElement.classList.add('no-image')"
+        >
+        <div class="hero__image-fallback">
+          <i class="fa-solid fa-user"></i>
+          <p>プロフィール写真</p>
+        </div>
+        <div class="hero__image-badge">
+          <span class="hero__badge-text">瑞穂区</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="hero__stats">
+      <div class="hero__stats-inner">
+        <div class="hero__stat">
+          <span class="hero__stat-num">二児の母</span>
+          <span class="hero__stat-label">子育て世代の声を政治へ</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">食の安全</span>
+          <span class="hero__stat-label">オーガニック給食を推進</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">瑞穂区で活動</span>
+          <span class="hero__stat-label">地域の暮らしに寄り添う</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__wave">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PROFILE SECTION
+  =========================================== -->
+  <section class="section profile" id="profile">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <p class="section__en">Profile</p>
+        <h2 class="section__title">プロフィール</h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="profile__grid">
+        <div class="profile__image-wrap" data-animate="fade-right">
+          <img
+            src="images/profile.jpg"
+            alt="魚住かな プロフィール写真"
+            class="profile__image"
+            id="profile-image"
+            onerror="this.style.display='none'; document.getElementById('profile-fallback').style.display='flex';"
+          >
+          <div class="profile__image-fallback" id="profile-fallback">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div class="profile__image-deco"></div>
+          <div class="profile__image-frame"></div>
+        </div>
+
+        <div class="profile__content" data-animate="fade-left">
+          <div class="profile__name-block">
+            <h3 class="profile__name">魚住 かな</h3>
+            <p class="profile__name-en">Uozumi Kana</p>
+          </div>
+          <div class="profile__info">
+            <div class="profile__info-item">
+              <span class="profile__info-label">
+                <i class="fa-solid fa-location-dot"></i>
+                活動エリア
+              </span>
+              <span class="profile__info-value">愛知県名古屋市／名古屋市瑞穂区</span>
+            </div>
+          </div>
+          <div class="profile__bio">
+            <p>
+              1982年生まれ、愛知県名古屋市在住。二児の母。現在は夫の会社を手伝いながら、PTA活動、こども食堂、コンポストの普及活動、オーガニック給食の活動に取り組んでいます。
+            </p>
+            <p>
+              コンポストの普及活動を通じて、農薬や添加物が日本で大量に使われている現状を知り、食の安全への関心からオーガニック給食の活動を始めました。現在は、名古屋市瑞穂区を中心に、食の安全と子育て支援を軸に政治活動を行っています。
+            </p>
+          </div>
+          <a href="#why" class="profile__more-btn">
+            活動にかける想いを読む <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       WHY / MESSAGE SECTION
+  =========================================== -->
+  <section class="why" id="why">
+    <div class="why__wave-top">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,40 C360,0 1080,80 1440,40 L1440,0 L0,0 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <p class="section__en section__en--light">Why I'm Running</p>
+        <h2 class="section__title section__title--light">なぜ活動するのか</h2>
+        <div class="section__line section__line--light"></div>
+      </div>
+
+      <div class="why__content">
+        <div class="why__quote" data-animate="fade-up">
+          <div class="why__quote-mark">"</div>
+          <p class="why__quote-text">
+            食べることは生きること。<br>
+            子どもたちの世代の日本を守りたい。
+          </p>
+          <div class="why__quote-bar"></div>
+          <p class="why__quote-author">— 魚住 かな</p>
+        </div>
+
+        <div class="why__body" data-animate="fade-up">
+          <p>
+            コロナワクチンへの違和感をきっかけに政治へ関心を持ち、学ぶほどに「今の政治は本当に日本人のための政治なのか」と考えるようになりました。
+          </p>
+          <p>
+            日本の本当の歴史や世界の動きについて学ぶなかで、このままではいけない、子どもたちの世代の日本を守るためには私たち世代が行動しなければならないと強く感じました。
+          </p>
+          <p>
+            食の安全を守ること、安心して子どもを産み育てられる環境を整えること、地域の暮らしを持続可能にしていくこと。その一つひとつを、現場の声から政治へつなげていきます。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="why__wave-bottom">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       POLICIES SECTION
+  =========================================== -->
+  <section class="section policies" id="policies">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <p class="section__en">Policies</p>
+        <h2 class="section__title">政策・提言</h2>
+        <div class="section__line"></div>
+        <p class="section__desc">魚住かなが取り組む3つの重点政策</p>
+      </div>
+
+      <div class="policies__grid">
+
+        <!-- Policy 1 -->
+        <div class="policy-card" data-animate="fade-up" data-delay="0">
+          <div class="policy-card__top">
+            <span class="policy-card__num">01</span>
+            <span class="policy-card__icon">🌾</span>
+          </div>
+          <h3 class="policy-card__title">食の安全と<br>オーガニック給食</h3>
+          <p class="policy-card__catch">食べることは生きること。毎日の食から健康を守ります。</p>
+          <ul class="policy-card__list">
+            <li>添加物の少ない食事の大切さを広げる</li>
+            <li>農薬を使っていない野菜や旬の食材を取り入れる</li>
+            <li>子どもの食育から家庭へ食の大切さを伝える</li>
+            <li>オーガニック給食の推進に取り組む</li>
+            <li>健康な身体づくりを食の面から支える</li>
+          </ul>
+          <div class="policy-card__footer">
+            <span class="policy-card__priority">最重点政策</span>
+          </div>
+        </div>
+
+        <!-- Policy 2 (Featured) -->
+        <div class="policy-card policy-card--featured" data-animate="fade-up" data-delay="100">
+          <div class="policy-card__top">
+            <span class="policy-card__num">02</span>
+            <span class="policy-card__icon">👨‍👩‍👧‍👦</span>
+          </div>
+          <h3 class="policy-card__title">子育て支援</h3>
+          <p class="policy-card__catch">子どもを産み育てることが、喜びになる社会へ。</p>
+          <ul class="policy-card__list">
+            <li>誰もが安心して子育てできる環境を整える</li>
+            <li>子育て給付金の拡充を目指す</li>
+            <li>子育て支援クーポンの配布を進める</li>
+            <li>病児保育の充実に取り組む</li>
+          </ul>
+          <div class="policy-card__footer">
+            <span class="policy-card__priority policy-card__priority--featured">重点政策</span>
+          </div>
+        </div>
+
+        <!-- Policy 3 -->
+        <div class="policy-card" data-animate="fade-up" data-delay="200">
+          <div class="policy-card__top">
+            <span class="policy-card__num">03</span>
+            <span class="policy-card__icon">🌱</span>
+          </div>
+          <h3 class="policy-card__title">コンポスト普及と<br>持続可能な地域</h3>
+          <p class="policy-card__catch">生ごみを資源に変え、循環する暮らしを広げます。</p>
+          <ul class="policy-card__list">
+            <li>コンポスト導入への助成を目指す</li>
+            <li>家庭から出る生ごみの減量を進める</li>
+            <li>生ごみが大切な資源になることを伝える</li>
+            <li>地域で循環する持続可能な社会を推進する</li>
+            <li>環境にやさしい暮らしを身近な行動から広げる</li>
+          </ul>
+          <div class="policy-card__footer">
+            <span class="policy-card__priority">重点政策</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ACTIVITIES SECTION
+  =========================================== -->
+  <section class="section activities" id="activities">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <p class="section__en">Activities</p>
+        <h2 class="section__title">活動報告</h2>
+        <div class="section__line"></div>
+        <p class="section__desc">食の安全、子育て、循環する暮らしを広げる日々の活動</p>
+      </div>
+
+      <div class="activities__grid">
+        <article class="activity-card" data-animate="fade-up" data-delay="0">
+          <div class="activity-card__image">
+            <div class="activity-card__image-placeholder">
+              <i class="fa-regular fa-image"></i>
+              <span>活動写真</span>
+            </div>
+          </div>
+          <div class="activity-card__content">
+            <time class="activity-card__date" datetime="2025-06-01">2025.06.01</time>
+            <h4 class="activity-card__title">街頭演説を行いました</h4>
+            <p class="activity-card__desc">地域で街頭活動を実施。食の安全、子育て支援、持続可能な暮らしについて、多くの方にお声がけいただきました。</p>
+          </div>
+        </article>
+
+        <article class="activity-card" data-animate="fade-up" data-delay="100">
+          <div class="activity-card__image">
+            <div class="activity-card__image-placeholder">
+              <i class="fa-regular fa-image"></i>
+              <span>活動写真</span>
+            </div>
+          </div>
+          <div class="activity-card__content">
+            <time class="activity-card__date" datetime="2025-05-25">2025.05.25</time>
+            <h4 class="activity-card__title">コンポスト普及活動</h4>
+            <p class="activity-card__desc">生ごみを資源に変えるコンポストの魅力を伝え、家庭からできるごみ減量と循環型の暮らしを広げています。</p>
+          </div>
+        </article>
+
+        <article class="activity-card" data-animate="fade-up" data-delay="200">
+          <div class="activity-card__image">
+            <div class="activity-card__image-placeholder">
+              <i class="fa-regular fa-image"></i>
+              <span>活動写真</span>
+            </div>
+          </div>
+          <div class="activity-card__content">
+            <time class="activity-card__date" datetime="2025-05-18">2025.05.18</time>
+            <h4 class="activity-card__title">こども食堂・食育活動</h4>
+            <p class="activity-card__desc">こども食堂やオーガニック給食の活動を通じて、子どもたちの健康と食の大切さを伝えています。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="activities__more" data-animate="fade-up">
+        <a href="#" class="btn btn--outline-dark" id="activities-more-btn">
+          活動報告をもっと見る
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SUPPORT / EMAIL REGISTRATION SECTION
+  =========================================== -->
+  <section class="support" id="support">
+    <div class="support__bg">
+      <div class="support__orb support__orb--1"></div>
+      <div class="support__orb support__orb--2"></div>
+      <div class="container">
+        <div class="support__inner">
+          <div class="support__content" data-animate="fade-right">
+            <p class="section__en section__en--light">Support</p>
+            <h2 class="section__title section__title--light">サポーター登録</h2>
+            <div class="section__line section__line--light"></div>
+            <p class="support__desc">
+              魚住かなの活動情報・イベント等のお知らせを<br>
+              メールでお届けします。
+            </p>
+            <div class="support__features">
+              <div class="support__feature">
+                <i class="fa-solid fa-envelope"></i>
+                <span>活動報告をお届け</span>
+              </div>
+              <div class="support__feature">
+                <i class="fa-solid fa-bell"></i>
+                <span>イベント情報をいち早く</span>
+              </div>
+              <div class="support__feature">
+                <i class="fa-solid fa-lock"></i>
+                <span>個人情報は厳重に管理</span>
+              </div>
+            </div>
+          </div>
+          <div class="support__form-wrap" data-animate="fade-left">
+            <div class="support__form-card">
+              <h3 class="support__form-title">メールマガジンに登録</h3>
+              <form class="support__form" id="email-form" novalidate>
+                <div class="support__form-group">
+                  <label for="support-name" class="support__label">お名前</label>
+                  <input
+                    type="text"
+                    id="support-name"
+                    name="name"
+                    placeholder="山田 花子"
+                    class="support__input"
+                  >
+                </div>
+                <div class="support__form-group">
+                  <label for="support-email" class="support__label">メールアドレス <span class="required">必須</span></label>
+                  <input
+                    type="email"
+                    id="support-email"
+                    name="email"
+                    placeholder="example@email.com"
+                    class="support__input"
+                    required
+                  >
+                </div>
+                <!-- 🗳️ 公職選挙法（ネット選挙運動）対応のための同意チェックボックス -->
+                <div class="support__form-group" style="display: flex; gap: 0.5rem; align-items: flex-start; margin-top: 1rem;">
+                  <input
+                    type="checkbox"
+                    id="support-agree"
+                    name="agree"
+                    style="margin-top: 0.3rem; width: 16px; height: 16px; cursor: pointer;"
+                    required
+                  >
+                  <label for="support-agree" style="font-size: 0.85rem; color: var(--color-text-mid); cursor: pointer; line-height: 1.4;">
+                    活動報告および選挙運動に関する電子メールの受信に同意する <span class="required">必須</span>
+                  </label>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full" id="support-submit">
+                  <i class="fa-solid fa-envelope"></i>
+                  メルマガに登録する
+                </button>
+                <p class="support__note" style="margin-top: 1rem; text-align: left;">
+                  ※ 18歳未満の方の登録はご遠慮ください。<br>
+                  ※ メールアドレスは活動情報の配信にのみ使用します。配信解除はメール内リンクよりいつでも行えます。
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION
+  =========================================== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <p class="section__en">Contact</p>
+        <h2 class="section__title">お問い合わせ</h2>
+        <div class="section__line"></div>
+        <p class="section__desc">ご質問・ご意見・取材のお申し込みはこちらから</p>
+      </div>
+
+      <form
+        class="contact__form"
+        id="contact-form"
+        action=""
+        method="POST"
+        data-animate="fade-up"
+      >
+        <div class="contact__form-grid">
+          <div class="form-group">
+            <label for="contact-name" class="form-label">
+              お名前 <span class="required">必須</span>
+            </label>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              class="form-input"
+              placeholder="山田 太郎"
+              required
+            >
+          </div>
+          <div class="form-group">
+            <label for="contact-email" class="form-label">
+              メールアドレス <span class="required">必須</span>
+            </label>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              class="form-input"
+              placeholder="example@email.com"
+              required
+            >
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="contact-subject" class="form-label">件名</label>
+          <input
+            type="text"
+            id="contact-subject"
+            name="subject"
+            class="form-input"
+            placeholder="ご質問・メッセージなど"
+          >
+        </div>
+        <div class="form-group">
+          <label for="contact-message" class="form-label">
+            メッセージ <span class="required">必須</span>
+          </label>
+          <textarea
+            id="contact-message"
+            name="message"
+            class="form-textarea"
+            rows="6"
+            placeholder="お問い合わせ内容をご記入ください"
+            required
+          ></textarea>
+        </div>
+        <div class="form-submit">
+          <button type="submit" class="btn btn--primary btn--large" id="contact-submit">
+            <i class="fa-solid fa-paper-plane"></i>
+            送信する
+          </button>
+        </div>
+        <div class="form-message" id="form-message" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+  =========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <p class="footer__name">魚住 かな</p>
+          <p class="footer__sub">名古屋市瑞穂区 政治活動サイト</p>
+          <p class="footer__tagline">食べることは生きること。子どもたちの未来を守る。</p>
+          
+          <!-- 🗳️ 公職選挙法（ネット選挙運動）対応のための連絡責任表示 -->
+          <div class="footer__contact-info" style="margin-top: 2rem; font-size: 0.85rem; line-height: 1.6; color: rgba(255,255,255,0.5);">
+            <p style="color: var(--color-white); font-weight: 700; margin-bottom: 0.5rem; font-size: 0.9rem;">【送信責任者・連絡先】</p>
+            <p>運営主体：魚住かな 後援会事務所</p>
+            <p>メール：mmnobd36@gmail.com</p>
+          </div>
+        </div>
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
+          <a href="#profile">プロフィール</a>
+          <a href="#why">想い</a>
+          <a href="#policies">政策</a>
+          <a href="#activities">活動報告</a>
+          <a href="#support">サポーター登録</a>
+          <a href="#contact">お問い合わせ</a>
+        </nav>
+        <div class="footer__sns-wrap">
+          <p class="footer__sns-title">SNS</p>
+          <div class="footer__sns">
+            <a href="https://x.com/Mahopacana" class="footer__sns-link" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://www.instagram.com/kanauozumi/" class="footer__sns-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/kana.uozumi" class="footer__sns-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.youtube.com/watch?v=uSHBRfeoKqc&t=25s" class="footer__sns-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__divider"></div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 魚住かな後援会事務所. All rights reserved.</p>
+        <p class="footer__legal">本サイトは公職選挙法（インターネット選挙運動に関する規定）に基づき運営されています。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=2"></script>
+</body>
+</html>
